@@ -13,7 +13,7 @@ pipeline{
     stage('2. appliaction build and test'){
       steps{
         echo "Verfying python synatx...."
-        bat 'python -m py_compile app.py'
+        bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m py_compile app.py'
       }
     }
     stage('3. docker build and test'){
